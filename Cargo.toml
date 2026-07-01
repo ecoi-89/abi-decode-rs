@@ -1,0 +1,17 @@
+[package]
+name = "abi-decode-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["Hannah Hayes"]
+license = "MIT"
+description = "Static ABI decoder for typed Ethereum return data"
+
+[lib]
+name = "abidec"
+path = "src/lib.rs"
+
+[[bin]]
+name = "abidec"
+path = "src/main.rs"
+
+[dependencies]
