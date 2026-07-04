@@ -1,1 +1,1 @@
-// Shared library entry point for the ABI decoder.
+pub mod error;
