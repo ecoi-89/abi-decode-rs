@@ -18,6 +18,16 @@ fn decodes_uint256_and_address() {
 }
 
 #[test]
+fn decodes_max_uint256() {
+    let data = "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff";
+    let values = decode("uint256", data).unwrap();
+    assert_eq!(
+        values[0].to_string(),
+        "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+    );
+}
+
+#[test]
 fn decodes_boolean_words() {
     let values = decode("bool", TRUE_WORD).unwrap();
     assert_eq!(values[0].to_string(), "true");
